@@ -154,6 +154,3 @@ See LICENSE file in the symptom checker module for details.
 For issues or questions, please create an issue in the GitHub repository.
 
 ---
-
-**Last Updated**: March 2026  
-**Repository**: https://github.com/bipinmallick252525-dot/Ai-Health-and-Ed-
